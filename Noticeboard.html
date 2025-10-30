@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notice Board - My College</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="Noticeboard.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <header class="top-bar">
+        <div class="container">
+           <b class="new-list">Latest</b>
+           <marquee class="headquarter">My College Intelligence Plus Curiosity-that is the root of true Education</marquee>
+        </div>
+    </header>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <img src="../images/4d11540b1a91a3416143f08d15f8085f.png" alt="College Logo" height="80" width="80">
+            </div>
+            
+            <!-- CSS-only mobile menu toggle -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-toggle-label">
+                <i class="fas fa-bars"></i>
+            </label>
+            
+            <nav>
+                <ul class="menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About page</a></li>
+                    <li><a href="Academics.html">Academics</a></li>
+                    <li><a href="Admission.html">Admission</a></li>
+                    
+                    <li><a href="Noticeboard.html">Notice Board</a></li>
+                    <li><a href="#contact">Contact us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Notice Board Hero Section -->
+    <section class="notice-hero">
+        <div class="container">
+            <h1>College Notice Board</h1>
+            <p>Stay updated with the latest announcements, events, and important information from the college administration</p>
+        </div>
+    </section>
+
+    <!-- Notice Board Main Section -->
+    <section class="notice-section">
+        <div class="container">
+            <h2 class="section-title">Latest Notices & Announcements</h2>
+
+            <!-- Filter Section -->
+            <div class="filter-section">
+                <div class="filter-row">
+                    <div class="filter-group">
+                        <label for="category">Category</label>
+                        <select id="category" class="filter-select">
+                            <option value="all">All Categories</option>
+                            <option value="academic">Academic</option>
+                            <option value="examination">Examination</option>
+                            <option value="event">Events</option>
+                            <option value="placement">Placement</option>
+                            <option value="administrative">Administrative</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="department">Department</label>
+                        <select id="department" class="filter-select">
+                            <option value="all">All Departments</option>
+                            <option value="computer">Computer Science</option>
+                            <option value="management">Management</option>
+                            <option value="commerce">Commerce</option>
+                            <option value="science">Science</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="priority">Priority</label>
+                        <select id="priority" class="filter-select">
+                            <option value="all">All Priorities</option>
+                            <option value="urgent">Urgent</option>
+                            <option value="important">Important</option>
+                            <option value="normal">Normal</option>
+                        </select>
+                    </div>
+                    <div class="search-box">
+                        <input type="text" class="search-input" placeholder="Search notices...">
+                        <button class="search-btn">Search</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Notice Categories -->
+            <div class="categories-section">
+                <div class="categories-grid">
+                    <div class="category-card active" data-category="all">
+                        <div class="category-icon">📢</div>
+                        <h3>All Notices <span class="category-count">24</span></h3>
+                    </div>
+                    <div class="category-card" data-category="academic">
+                        <div class="category-icon">📚</div>
+                        <h3>Academic <span class="category-count">8</span></h3>
+                    </div>
+                    <div class="category-card" data-category="examination">
+                        <div class="category-icon">📝</div>
+                        <h3>Examination <span class="category-count">6</span></h3>
+                    </div>
+                    <div class="category-card" data-category="event">
+                        <div class="category-icon">🎉</div>
+                        <h3>Events <span class="category-count">5</span></h3>
+                    </div>
+                    <div class="category-card" data-category="placement">
+                        <div class="category-icon">💼</div>
+                        <h3>Placement <span class="category-count">3</span></h3>
+                    </div>
+                    <div class="category-card" data-category="administrative">
+                        <div class="category-icon">🏛️</div>
+                        <h3>Administrative <span class="category-count">2</span></h3>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Notices Grid -->
+            <div class="notices-container">
+                <div class="notice-header">
+                    <h3>Recent Announcements</h3>
+                    <div class="notice-count">24 Notices</div>
+                </div>
+                <div class="notices-grid">
+                    <!-- Notice Item 1 -->
+                    <div class="notice-item urgent">
+                        <div class="notice-header-row">
+                            <div class="notice-title">Mid-Term Examination Schedule - April 2024</div>
+                            <div class="notice-date">March 28, 2024</div>
+                        </div>
+                        <div class="notice-excerpt">
+                            The schedule for Mid-Term Examinations for all undergraduate programs has been published. Students are advised to check the examination timetable carefully.
+                        </div>
+                        <div class="notice-meta">
+                            <span class="notice-department">Examination Cell</span>
+                            <span class="notice-tag">Examination</span>
+                            <span class="notice-tag">Urgent</span>
+                            <span class="notice-attachment">📎 Exam_Schedule.pdf</span>
+                        </div>
+                    </div>
+
+                    <!-- Notice Item 2 -->
+                    <div class="notice-item important">
+                        <div class="notice-header-row">
+                            <div class="notice-title">Summer Vacation Schedule 2024</div>
+                            <div class="notice-date">March 25, 2024</div>
+                        </div>
+                        <div class="notice-excerpt">
+                            The college will remain closed for summer vacation from May 15, 2024 to June 15, 2024. All academic activities will resume from June 16, 2024.
+                        </div>
+                        <div class="notice-meta">
+                            <span class="notice-department">Administration</span>
+                            <span class="notice-tag">Administrative</span>
+                            <span class="notice-tag">Important</span>
+                        </div>
+                    </div>
+
+                    <!-- Notice Item 3 -->
+                    <div class="notice-item new">
+                        <div class="notice-header-row">
+                            <div class="notice-title">Campus Placement Drive - Tech Solutions Inc.</div>
+                            <div class="notice-date">March 22, 2024</div>
+                        </div>
+                        <div class="notice-excerpt">
+                            Tech Solutions Inc. will be conducting campus placement drive for BCA and MCA final year students on April 10, 2024. Eligible students must register by April 5, 2024.
+                        </div>
+                        <div class="notice-meta">
+                            <span class="notice-department">Placement Cell</span>
+                            <span class="notice-tag">Placement</span>
+                            <span class="notice-tag">New</span>
+                            <span class="notice-attachment">📎 Placement_Details.pdf</span>
+                        </div>
+                    </div>
+
+                    <!-- Notice Item 4 -->
+                    <div class="notice-item">
+                        <div class="notice-header-row">
+                            <div class="notice-title">Workshop on Artificial Intelligence & Machine Learning</div>
+                            <div class="notice-date">March 20, 2024</div>
+                        </div>
+                        <div class="notice-excerpt">
+                            Department of Computer Science is organizing a 3-day workshop on AI & ML from April 5-7, 2024. Interested students can register with the department coordinator.
+                        </div>
+                        <div class="notice-meta">
+                            <span class="notice-department">Computer Science</span>
+                            <span class="notice-tag">Event</span>
+                            <span class="notice-tag">Workshop</span>
+                        </div>
+                    </div>
+
+                    <!-- Notice Item 5 -->
+                    <div class="notice-item">
+                        <div class="notice-header-row">
+                            <div class="notice-title">Fee Payment Last Date Extended</div>
+                            <div class="notice-date">March 18, 2024</div>
+                        </div>
+                        <div class="notice-excerpt">
+                            The last date for payment of semester fees has been extended to March 31, 2024. Students are requested to clear their dues before the deadline to avoid late fees.
+                        </div>
+                        <div class="notice-meta">
+                            <span class="notice-department">Accounts Department</span>
+                            <span class="notice-tag">Academic</span>
+                            <span class="notice-tag">Fee</span>
+                        </div>
+                    </div>
+
+                    <!-- Notice Item 6 -->
+                    <div class="notice-item">
+                        <div class="notice-header-row">
+                            <div class="notice-title">Library Summer Timings</div>
+                            <div class="notice-date">March 15, 2024</div>
+                        </div>
+                        <div class="notice-excerpt">
+                            From April 1, 2024, the college library will follow summer timings: 8:00 AM to 6:00 PM (Monday to Saturday). Sunday will remain a holiday.
+                        </div>
+                        <div class="notice-meta">
+                            <span class="notice-department">Library</span>
+                            <span class="notice-tag">Administrative</span>
+                        </div>
+                    </div>
+
+                    <!-- Notice Item 7 -->
+                    <div class="notice-item">
+                        <div class="notice-header-row">
+                            <div class="notice-title">Sports Week 2024 Registration</div>
+                            <div class="notice-date">March 12, 2024</div>
+                        </div>
+                        <div class="notice-excerpt">
+                            Annual Sports Week will be conducted from April 20-25, 2024. Students interested in participating can register with the sports department by April 10, 2024.
+                        </div>
+                        <div class="notice-meta">
+                            <span class="notice-department">Sports Department</span>
+                            <span class="notice-tag">Event</span>
+                            <span class="notice-tag">Sports</span>
+                            <span class="notice-attachment">📎 Sports_Schedule.pdf</span>
+                        </div>
+                    </div>
+
+                    <!-- Notice Item 8 -->
+                    <div class="notice-item">
+                        <div class="notice-header-row">
+                            <div class="notice-title">Scholarship Application Deadline</div>
+                            <div class="notice-date">March 10, 2024</div>
+                        </div>
+                        <div class="notice-excerpt">
+                            Last date to apply for various government and private scholarships is March 31, 2024. Eligible students should submit their applications with required documents.
+                        </div>
+                        <div class="notice-meta">
+                            <span class="notice-department">Scholarship Cell</span>
+                            <span class="notice-tag">Academic</span>
+                            <span class="notice-tag">Scholarship</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Links Section -->
+    <section class="quick-links-section">
+        <div class="container">
+            <h2 class="section-title">Quick Access</h2>
+            <div class="links-grid">
+                <div class="link-card">
+                    <div class="link-icon">📋</div>
+                    <h3>Academic Calendar</h3>
+                    <ul class="link-list">
+                        <li><a href="#">2024-25 Academic Calendar</a></li>
+                        <li><a href="#">Holiday List 2024</a></li>
+                        <li><a href="#">Exam Schedule</a></li>
+                        <li><a href="#">Event Calendar</a></li>
+                    </ul>
+                </div>
+                <div class="link-card">
+                    <div class="link-icon">📄</div>
+                    <h3>Downloads</h3>
+                    <ul class="link-list">
+                        <li><a href="#">Application Forms</a></li>
+                        <li><a href="#">Fee Structure</a></li>
+                        <li><a href="#">Syllabus</a></li>
+                        <li><a href="#">College Brochure</a></li>
+                    </ul>
+                </div>
+                <div class="link-card">
+                    <div class="link-icon">🔔</div>
+                    <h3>Subscribe</h3>
+                    <ul class="link-list">
+                        <li><a href="#">Email Alerts</a></li>
+                        <li><a href="#">SMS Notifications</a></li>
+                        <li><a href="#">WhatsApp Updates</a></li>
+                        <li><a href="#">Mobile App</a></li>
+                    </ul>
+                </div>
+                <div class="link-card">
+                    <div class="link-icon">📞</div>
+                    <h3>Contact</h3>
+                    <ul class="link-list">
+                        <li><a href="#">Administration</a></li>
+                        <li><a href="#">Examination Cell</a></li>
+                        <li><a href="#">Placement Office</a></li>
+                        <li><a href="#">Department Heads</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Archive Section -->
+    <section class="archive-section">
+        <div class="container">
+            <h2 class="section-title">Notice Archive</h2>
+            <div class="archive-years">
+                <button class="year-btn active">2024</button>
+                <button class="year-btn">2023</button>
+                <button class="year-btn">2022</button>
+                <button class="year-btn">2021</button>
+                <button class="year-btn">2020</button>
+                <button class="year-btn">2019</button>
+                <button class="year-btn">2018</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container footer-container">
+            <div class="quick first">
+                <h2 class="title-2">Quick Links</h2>
+                <ul class="ul7">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="academics.html">Academics</a></li>
+                    <li><a href="admission.html">Admissions</a></li>
+                </ul>
+            </div>
+            <div class="quick first">
+                <h2 class="title-2">Notice Categories</h2>
+                <ul class="ul7">
+                    <li><a href="#">Academic Notices</a></li>
+                    <li><a href="#">Examination</a></li>
+                    <li><a href="#">Events</a></li>
+                    <li><a href="#">Placements</a></li>
+                </ul>
+            </div>
+            <div class="quick first">
+                <h2 class="title-2">Information</h2>
+                <ul class="ul7">
+                    <li><a href="#">Archives</a></li>
+                    <li><a href="#">Downloads</a></li>
+                    <li><a href="#">Calendar</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+            <div class="quick first">
+                <h2 class="title-2">GET IN TOUCH</h2>
+                <ul class="GET">
+                   <li><i class="fa-solid fa-envelope" style="color: #ffcc00;"></i> E-MAIL: <a href="mailto:notices@mycollege.edu">notices@mycollege.edu</a></li>
+                   <li><i class="fa-solid fa-headphones" style="color: #ffcc00;"></i> NOTICE HELPLINE: +91-XXXXXXXXXX</li>
+                   <li><i class="fa-solid fa-phone" style="color: #ffcc00;"></i> CONTACT NO: +91-XXXXXXXXXX</li>
+                   <li><i class="fa-solid fa-globe" style="color: #ffcc00;"></i> WEBSITE: <a href="https://www.mycollege.com">https://www.mycollege.com</a></li>
+                </ul>
+                <ul class="social">
+                   <li><a href="#"><img src="../images/Facebook_icon.svg.png" alt="Facebook" height="40" width="40"></a></li>
+                   <li><a href="#"><img src="../images/download (1).png" alt="Twitter" height="40" width="40"></a></li>
+                   <li><a href="#"><img src="../images/Instagram_icon.png.webp" alt="Instagram" height="40" width="40"></a></li>
+                   <li><a href="#"><img src="../images/LinkedIn_icon.svg.webp" alt="LinkedIn" height="40" width="40"></a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
